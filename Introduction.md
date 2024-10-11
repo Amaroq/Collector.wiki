@@ -1,4 +1,4 @@
-##Purpose
+# Purpose
 
 The "Collector" software is a web-application that provides necessary means to organize and stay on top of your miniature-collection. It provides different ways to categorize and order your already aquired miniatures and sets, as well as those that you have set your eye on but have not yet bought. \
 Users have full control over the categories used to organize their miniatures, as well as use already existing category-templates (aimed at different kinds of collectors - e.g. the Games Workshop-follower, Display-Painter or Indie-game-enthusiast. \
