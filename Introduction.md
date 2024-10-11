@@ -8,3 +8,19 @@ As users have accounts and their information stored it is not yet planned to int
 
 # Intended Audience and Use
 "Collector" aims to be the go to solution for tabletop and miniature-painting enthusiasts in terms of organizing their collection and keeping an eye on their spendings. Users might have been in the miniature-hobby for quite some time, or are just starting out. 
+
+# Product Scope
+to do
+
+# Definitions and Acronyms
+| Word | Meaning |
+| ---- | ------- |
+| Miniature/model | One miniature of any kind. Might have been aquired individually or as part of a box set. A miniature has a distinct name. |
+| Box/box set | A collection of miniatures that are sold and aquired together. Usually refers to a product sold by a publisher of a tabletop-game or miniature-line.|
+| Publisher | A company that produces and/or sells miniatures, miniature boxes and/or STL files for 3D printing. |
+| STL file | A file that can be used to print out miniatures using a 3D printer. |
+| Category | Means to organize miniatures. Usually refers to a specific game system or intended use of a miniature - e.g. "Warhammer 40k" or "Display Model" |
+| Project | An individually defined collection of miniatures that are used for a related project. An example for a project would be "Golden Demon entry 2025" and may contain multiple miniatures that will all be used for that project. Additionally, materials can be added to a project. |
+| Label | Labels further the possibility of individualize a user's collection. |
+| Readiness state | A miniature can be not started, built, primed, painted, based and finished. |
+| Materials | Users can choose to add materials to their collection and add them to a project, e.g. one has aquired plinths for their "Golden Demon entry 2025 project", and adds one of those to the project. The other plinths remain available to be added to other projects. |
