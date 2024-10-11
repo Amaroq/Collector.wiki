@@ -5,3 +5,6 @@ Users have full control over the categories used to organize their miniatures, a
 Users can add miniatures one by one or add them by adding boxes. Each miniature a user has in their collections provides fields for price, date of aquiring, publisher and additional notes. In addition users have the ability to create projects and add miniatures to those projects. Projects as well as categories can be used to filter aquired and wishlisted miniatures. \
 Models can be given tags as well, to further provide means of categorizing. Additionally, models can have a readiness-state. There are several readiness-states already provided to the user, but those can be added to and deleted individually for each user. \
 As users have accounts and their information stored it is not yet planned to integrate a a photo-upload feature, as little webspace is provided by the used hosting-service. This might change later down the road. 
+
+# Intended Audience
+"Collector" aims to be the go to solution for tabletop and miniature-painting enthusiasts in terms of organizing their collection and keeping an eye on their spendings. 
