@@ -6,5 +6,5 @@ Users can add miniatures one by one or add them by adding boxes. Each miniature 
 Models can be given tags as well, to further provide means of categorizing. Additionally, models can have a readiness-state. There are several readiness-states already provided to the user, but those can be added to and deleted individually for each user. \
 As users have accounts and their information stored it is not yet planned to integrate a a photo-upload feature, as little webspace is provided by the used hosting-service. This might change later down the road. 
 
-# Intended Audience
-"Collector" aims to be the go to solution for tabletop and miniature-painting enthusiasts in terms of organizing their collection and keeping an eye on their spendings. 
+# Intended Audience and Use
+"Collector" aims to be the go to solution for tabletop and miniature-painting enthusiasts in terms of organizing their collection and keeping an eye on their spendings. Users might have been in the miniature-hobby for quite some time, or are just starting out. 
