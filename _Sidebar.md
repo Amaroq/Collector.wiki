@@ -16,8 +16,8 @@
             4.2 [Database Design](Architecture#Database-Design)\
             4.3 [Endpoints](Architecture#Endpoints)
 5. [Design](Design)\
-            5.1 [Logo](Design#Logo)
-            5.2 [Colors](Design#Colors)
-            5.3 [Fonts](Design#Fonts)
-            5.4 [Buttons](Design#Buttons)
+            5.1 [Logo](Design#Logo)\
+            5.2 [Colors](Design#Colors)\
+            5.3 [Fonts](Design#Fonts)\
+            5.4 [Buttons](Design#Buttons)\
             5.5 [Accessibility Considerations](Accessibility-Considerations)
