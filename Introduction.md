@@ -14,7 +14,7 @@ to do
 
 # Definitions and Acronyms
 | Word | Meaning |
-| ---- | ------- |
+|---|---|
 | Miniature/model | One miniature of any kind. Might have been aquired individually or as part of a box set. A miniature has a distinct name. |
 | Box/box set | A collection of miniatures that are sold and aquired together. Usually refers to a product sold by a publisher of a tabletop-game or miniature-line.|
 | Publisher | A company that produces and/or sells miniatures, miniature boxes and/or STL files for 3D printing. |
