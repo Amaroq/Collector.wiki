@@ -173,12 +173,12 @@
 |---|---|
 |ID|W14|
 |actors|user|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
+|Description|the user deletes a project.|
+|Precondition|user is authenticated and the project the user wants to delete exists and belongs to the user. The user is in the projects page (E4) and is viewing a project.|
+|Postcondition|the project is not displayed in the project-list and miniatures as well as materials cannot be added to this project. The project is deleted from the database|
+|Main scenario|<ul>|
 |Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|Related Use Cases|W29|
 
 
 |Use Case|Changing a miniature's state|
