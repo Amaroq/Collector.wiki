@@ -46,3 +46,51 @@
 |Main scenario|<ul><li> user clicks on the "forgot password"-option that is displayed during the login process</li><li>user enters the email-address associated with their account (1)</li><li>the system sends an email to the user's email-adress containing their username and a link to reset their password</li><li>the user enters their new password into two separate fields</li><li>user clicks on "set new password"</li><li>if the passwords in both fields are equal, the system sets the user's password to the newly specified one (2)</li><li>the user is forwarded to the login screen and can proceed to login with their new password</li></ul>|
 |Alternative scenario|(1)<ul><li>the entered email-address doesn't match any account -> no email is sent</li><li>setting a new password will not be possible without an associated email-address</li></ul>(2) the passwords don't match<ul><li>user is prompted to re-enter their new password in both fields</li><li>user may choose to display the entered passwords in real text</li><li>user clicks on "set new password"</li><li>if the passwords in both fields are equal, the system sets the user's password to the newly specified one</li><li>user is forwarded to the login screen and can proceed to login with their new password</li></ul>|
 |Related Use Cases|W2|
+
+
+|Use Case|Adding a new miniature|
+|---|---|
+|ID|W4|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a box of miniatures|
+|---|---|
+|ID|W5|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a new material|
+|---|---|
+|ID|W6|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a new project|
+|---|---|
+|ID|W7|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
