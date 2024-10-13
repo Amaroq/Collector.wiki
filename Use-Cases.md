@@ -94,3 +94,409 @@
 |Main scenario|<main scenario>|
 |Alternative scenario|<alt scenario>|
 |Related Use Cases|<rel uc>|
+
+
+|Use Case|Choosing a category template|
+|---|---|
+|ID|W8|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a new category|
+|---|---|
+|ID|W9|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Choosing a Label template|
+|---|---|
+|ID|W10|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a new label|
+|---|---|
+|ID|W11|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Deleting a category|
+|---|---|
+|ID|W12|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Deleting a label|
+|---|---|
+|ID|W13|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Deleting a project|
+|---|---|
+|ID|W14|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Changing a miniature's state|
+|---|---|
+|ID|W15|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a label to a miniature|
+|---|---|
+|ID|W16|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a miniature to a project|
+|---|---|
+|ID|W17|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Removing a miniature from a project|
+|---|---|
+|ID|W18|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a miniature to a category|
+|---|---|
+|ID|W19|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+|Use Case|Removing a miniature from a category|
+|---|---|
+|ID|W20|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+|Use Case|Adding a material to a project|
+|---|---|
+|ID|W21|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Removing a material from a project|
+|---|---|
+|ID|W22|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a miniature to the wishlist|
+|---|---|
+|ID|W23|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Transforming a wishlisted miniature to a bought miniature|
+|---|---|
+|ID|W24|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Adding a box to the wishlist|
+|---|---|
+|ID|W25|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Tranforming a wishlisted box to a bought box|
+|---|---|
+|ID|W26|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Removing a miniature from the wishlist|
+|---|---|
+|ID|W27|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Removing a box from the wishlist|
+|---|---|
+|ID|W28|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Viewing a project|
+|---|---|
+|ID|W29|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Filter miniatures using categories|
+|---|---|
+|ID|W30|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Filter miniatures using labels|
+|---|---|
+|ID|W31|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Filter for wishlisted miniatures|
+|---|---|
+|ID|W32|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Filter for bought miniatures|
+|---|---|
+|ID|W33|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Filter miniatures by state|
+|---|---|
+|ID|W34|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|View all miniatures|
+|---|---|
+|ID|W35|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|View all materials|
+|---|---|
+|ID|W36|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|View statistics|
+|---|---|
+|ID|W37|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Change username|
+|---|---|
+|ID|W38|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Change password|
+|---|---|
+|ID|W39|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Change email-address|
+|---|---|
+|ID|W40|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
+
+
+|Use Case|Delete account|
+|---|---|
+|ID|W41|
+|actors|<actors>|
+|Description|<description>|
+|Precondition|<precondition>|
+|Postcondition|<postcondition>|
+|Main scenario|<main scenario>|
+|Alternative scenario|<alt scenario>|
+|Related Use Cases|<rel uc>|
