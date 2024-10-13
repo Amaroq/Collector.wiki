@@ -105,7 +105,7 @@
 |Postcondition|the user can use all categories from the selected template and apply them to their miniatures|
 |Main scenario|<ul><li>the user clicks on "select category template"</li><li>the user is presented with multiple options for categories</li><li>the user clicks on the required category template</li><li>user clicks on "use category template"</li><li>user is redirected to their previous page</li>|
 |Alternative scenario|In case the user already has different categories applied to their miniatures, a warning is displayed, stating that if they choose a new category template, all categories assigned to their miniatures will be removed.|
-|Related Use Cases|-|
+|Related Use Cases|W10|
 
 
 |Use Case|Adding a new category|
@@ -126,52 +126,52 @@
 |actors|user|
 |Description|user chooses a label template|
 |Precondition|user is authenticated|
-|Postcondition|The new labels can be used to |
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|Postcondition|The new labels can be added to miniatures and used in the process of adding new miniatures or boxes.|
+|Main scenario|analogously to W8|
+|Alternative scenario|analogously to W8|
+|Related Use Cases|W5, W4, W8|
 
 
 |Use Case|Adding a new label|
 |---|---|
 |ID|W11|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|a user adds a new label that can be assigned to miniatures|
+|Precondition|user is authenticated. The number of labels the user has created does not exceed 20|
+|Postcondition|The new label can be added to miniatures and be used in the process of adding new miniatures or boxes.|
+|Main scenario|analogously to W9|
+|Alternative scenario|analogously to W9. In case the user already has 20 labels a warning is displayed that they reached the maximum number of labels and can not create more.|
+|Related Use Cases|W4, W5|
 
 
 |Use Case|Deleting a category|
 |---|---|
 |ID|W12|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|the user deletes a category.|
+|Precondition|user is authenticated and the category to be deleted exists.|
+|Postcondition|the category is removed from the database. All miniatures that were previously assigned to this category instead are not assigned to any category anymore.|
+|Main scenario|<ul><li>user is on the userdetails page (E2)</li><li>user clicks on "edit categories"</li><li>a list of all categories is displayed</li><li>user may select one or more categories from this list</li><li>user clicks on "remove categories"</li><li>user is prompted with a warning detailing the result of this action</li><li>user clicks on "delete category"</li><li>user is redirected to the previous page</li></ul>|
+|Alternative scenario|The user may abort the deletion-process by clicking on "cancel" when prompted to affirm the deletion. If the user chooses to do so, nothing happens.|
+|Related Use Cases|-|
 
 
 |Use Case|Deleting a label|
 |---|---|
 |ID|W13|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
-
+|actors|user|
+|Description|user can delete a label|
+|Precondition|user is authenticated|
+|Postcondition|no miniature is assigned this label anymore and the label is removed from the database|
+|Main scenario|<ul><li>user clicks on the "x"-symbol next to a label</li><li>the label is not displayed in the label list anymore</li></ul>|
+|Alternative scenario|If the label is assigned to at least one miniature, a warning is displayed detailing the consequences of this action. Users have to confirm the deletion of this label in a popup window. They may always choose to not delete the label and go back using the "cancel" button|
+|Related Use Cases|W4, W5|
+As labels should be able to be added quickly, the list of labels is always displayed in a popup-window. For each label there is always an "x"-symbol present, that can be used to quickly delete the label. Analogously in this popup-window there is always a textbar present to quickly add a new label.
 
 |Use Case|Deleting a project|
 |---|---|
 |ID|W14|
-|actors|<actors>|
+|actors|user|
 |Description|<description>|
 |Precondition|<precondition>|
 |Postcondition|<postcondition>|
