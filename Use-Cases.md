@@ -54,7 +54,7 @@
 |actors|user|
 |Description|A user adds a new miniature to their wishlist or collection.|
 |Precondition|The user is authenticated.|
-|Postcondition|The new miniature is displayed either in their miniature collection (E3) or their wishlist (E5) and can be added to projects (E4)|
+|Postcondition|The new miniature is displayed either in their miniature collection (E3), their wishlist (E5) and in all assigned projects (E4)|
 |Main scenario|<ul><li>user clicks on "add miniature"</li><li>user enters a miniature name</li><li>user enters a buying date</li><li>user enters a price</li><li>user enters a description (optional)</li><li>user selects a category (optional)</li><li>user selects one of multiple labels (optional)</li><li>user selects a project the miniature belongs to (optional)</li><li>user chooses a readiness state</li><li>user clicks on "save"</li><li>user is redirected to their previous page</li></ul>|
 |Alternative scenario|the miniature is not yet bought and should go to the wishlist<ul><li>user clicks on "add miniature"</li><li>user enters a miniature name</li><li>user toggles "wishlist miniature"</li><li>user enters a description (optional)</li><li>user selects a category (optional)</li><li>user selects one of multiple labels (optional)</li><li>user selects a project the miniature belongs to (optional)</li><li>user clicks on "save to wishlist"</li><li>user is redirected to their previous page</li></ul>|
 |Related Use Cases|-|
@@ -66,67 +66,67 @@
 |actors|user|
 |Description|a user adds a box of miniatures|
 |Precondition|user is authenticated|
-|Postcondition|the contents of the box are displayed in the miniatures list (E3)|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|Postcondition|the contents of the box are displayed in the miniatures list (E3) and all assigned projects (E4)|
+|Main scenario|<ul><li>user clicks on "add box"</li><li>user enters the names of miniatures</li><li>user enters the number of miniatures the box contains for each miniature</li><li>user enters the price of the box</li><li>user enters a description of the box (optional)</li><li>user selects a category (optional)</li><li>user selects one or multiple labels (optional)</li><li>user selects a project the box belongs to (optional)</li><li>user clicks on "save"</li></li>user is redirected to the miniatures page (E3)</ul>|
+|Alternative scenario|the price of each miniature in the box is not supposed to be automatically calculated but instead entered manually<ul><li>user does not specify a price for the box, instead toggles "enter price manually"</li><li>for each miniature-entry a new field "individual price" appears</li><li>user enters price for each miniature</li><li>the price field of the box displays the sum of all individual miniature prices</li><li>continue as stated in main scenario</ul>|
+|Related Use Cases|W4|
 
 
 |Use Case|Adding a new material|
 |---|---|
 |ID|W6|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user adds a new material to their collection.|
+|Precondition|User is authenticated.|
+|Postcondition|The new material is displayed in the materialslist (E7) and all assigned projects (E4)|
+|Main scenario|<ul><li>user clicks on "new material"</li><li>user enters the material's name, date acquired, type (optional) and producer (optional)</li><li>user selects project (optional)</li><li>user clicks on "save"</li><li>user is redirected to their previous page</li></ul>|
+|Alternative scenario|the material is not yet bought and instead is supposed to go to the wishlist<ul><li>user doesn't enter an acquired-date</li><li>the user toggles "add to wishlist"</li><li>proceed as stated above</li></ul>|
+|Related Use Cases|-|
 
 
 |Use Case|Adding a new project|
 |---|---|
 |ID|W7|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|user adds a new project|
+|Precondition|user is authenticated.|
+|Postcondition|the new project is available in the projects page (E4) and miniatures as well as materials can be added to it|
+|Main scenario|<ul><li>user clicks on "new project"</li><li>user enters a name of the project</li><li>user enters a description of the project (optional)</li><li>user enters a deadline (optional)</li><li>user clicks on "add miniatures"</li><li>a list of all miniatures not yet assigned to any project is displayed</li><li>user can add a miniature to the new project by clicking on the "+"-symbol on the right side of the list-entries</li><li>user clicks on "add materials"</li><li>a list of all materials is displayed</li><li>user can add materials to the project by clicking on the "+"-symbol on the right side of each list-entry</li><li>user clicks on "next"</li><li>an overview over the new project's details is displayed, including all added miniatures and materials</li><li>user clicks on "save project"</li></li>user is redirected to their previous page</li></ul>|
+|Alternative scenario|in both the adding-miniatures step and the adding-materials step the user may choose to add a new miniature or material, in which case they are redirected to the appropriate side and the current progress of adding a new progress is saved for later. After miniatures and materials are added, the user is redirected to where they were in the progress of adding a new project.|
+|Related Use Cases|W4, W6|
 
 
 |Use Case|Choosing a category template|
 |---|---|
 |ID|W8|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|the user chooses a category template|
+|Precondition|user is authenticated.|
+|Postcondition|the user can use all categories from the selected template and apply them to their miniatures|
+|Main scenario|<ul><li>the user clicks on "select category template"</li><li>the user is presented with multiple options for categories</li><li>the user clicks on the required category template</li><li>user clicks on "use category template"</li><li>user is redirected to their previous page</li>|
+|Alternative scenario|In case the user already has different categories applied to their miniatures, a warning is displayed, stating that if they choose a new category template, all categories assigned to their miniatures will be removed.|
+|Related Use Cases|-|
 
 
 |Use Case|Adding a new category|
 |---|---|
 |ID|W9|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|A user adds a new category|
+|Precondition|user is authenticated|
+|Postcondition|the new category can be applied to miniatures and used for filtering the miniature page (E3) and wishlist page (E5)|
+|Main scenario|<ul><li>user clicks on "new category"</li><li>user enters a name for the category</li><li>user clicks on "save"</li><li>user is redirected to their previous page</li></ul>|
+|Alternative scenario|In case, the category name is already chosen, the user is prompted to enter a different category name.|
+|Related Use Cases|W4, W5|
 
 
 |Use Case|Choosing a Label template|
 |---|---|
 |ID|W10|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
+|actors|user|
+|Description|user chooses a label template|
+|Precondition|user is authenticated|
+|Postcondition|The new labels can be used to |
 |Main scenario|<main scenario>|
 |Alternative scenario|<alt scenario>|
 |Related Use Cases|<rel uc>|
