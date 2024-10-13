@@ -51,22 +51,22 @@
 |Use Case|Adding a new miniature|
 |---|---|
 |ID|W4|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|A user adds a new miniature to their wishlist or collection.|
+|Precondition|The user is authenticated.|
+|Postcondition|The new miniature is displayed either in their miniature collection (E3) or their wishlist (E5) and can be added to projects (E4)|
+|Main scenario|<ul><li>user clicks on "add miniature"</li><li>user enters a miniature name</li><li>user enters a buying date</li><li>user enters a price</li><li>user enters a description (optional)</li><li>user selects a category (optional)</li><li>user selects one of multiple labels (optional)</li><li>user selects a project the miniature belongs to (optional)</li><li>user chooses a readiness state</li><li>user clicks on "save"</li><li>user is redirected to their previous page</li></ul>|
+|Alternative scenario|the miniature is not yet bought and should go to the wishlist<ul><li>user clicks on "add miniature"</li><li>user enters a miniature name</li><li>user toggles "wishlist miniature"</li><li>user enters a description (optional)</li><li>user selects a category (optional)</li><li>user selects one of multiple labels (optional)</li><li>user selects a project the miniature belongs to (optional)</li><li>user clicks on "save to wishlist"</li><li>user is redirected to their previous page</li></ul>|
+|Related Use Cases|-|
 
 
 |Use Case|Adding a box of miniatures|
 |---|---|
 |ID|W5|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
+|actors|user|
+|Description|a user adds a box of miniatures|
+|Precondition|user is authenticated|
+|Postcondition|the contents of the box are displayed in the miniatures list (E3)|
 |Main scenario|<main scenario>|
 |Alternative scenario|<alt scenario>|
 |Related Use Cases|<rel uc>|
