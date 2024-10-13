@@ -15,9 +15,13 @@
             4.1 [Classes](Architecture#Classes)\
             4.2 [Database Design](Architecture#Database-Design)\
             4.3 [Endpoints](Architecture#Endpoints)
-5. [Design](Design)\
-            5.1 [Logo](Design#Logo)\
-            5.2 [Colors](Design#Colors)\
-            5.3 [Fonts](Design#Fonts)\
-            5.4 [Buttons](Design#Buttons)\
-            5.5 [Accessibility Considerations](Accessibility-Considerations)
+5. [Use Cases and Flow](Use-Cases)\
+            5.1 [Use Case-Diagram](Use-Cases#Use-Case-Diagram)\
+            5.2 [Screenflow-Diagram](Use-Cases#Screenflow-Diagram)
+6. [Testing](Testing)
+7. [Design](Design)\
+            7.1 [Logo](Design#Logo)\
+            7.2 [Colors](Design#Colors)\
+            7.3 [Fonts](Design#Fonts)\
+            7.4 [Buttons](Design#Buttons)\
+            7.5 [Accessibility Considerations](Accessibility-Considerations)
