@@ -142,7 +142,8 @@
 |Main scenario|<ul><li>user enters a label-name to the text field in the label list window</li><li>user submits the label by clicking the "+"-button</li><li>the label is automatically assigned to whereever the label adding-process was started</li></ul>|
 |Alternative scenario|In case the user already has 20 labels a warning is displayed that they reached the maximum number of labels and can not create more.|
 |Related Use Cases|W4, W5|
-\As labels should be able to be added quickly, the list of labels is always displayed in a popup-window. For each label there is always an "x"-symbol present, that can be used to quickly delete the label. Analogously in this popup-window there is always a textbar present to quickly add a new label.
+
+As labels should be able to be added quickly, the list of labels is always displayed in a popup-window. For each label there is always an "x"-symbol present, that can be used to quickly delete the label. Analogously in this popup-window there is always a textbar present to quickly add a new label.
 
 |Use Case|Deleting a category|
 |---|---|
