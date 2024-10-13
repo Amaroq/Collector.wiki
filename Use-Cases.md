@@ -35,8 +35,7 @@
 |Description|a user uses their specified account information to log into their account.|
 |Precondition|the user is not yet authenticated|
 |Postcondition|the user is authenticated|
-|Main scenario|
-* user clicks on the "login" button
+|Main scenario|* user clicks on the "login" button
 * user enters their username and password
 * user click on "login" button|
 |Alternative scenario|username and/or password are wrong. In this case, either field is highlighted and the user is promted to try again with different login information. The user may choose to click on the "forgot password" button.|
@@ -50,16 +49,14 @@
 |Description|The user has forgotten their account information and needs to set a new password.|
 |Precondition|An account exists for a given email-address.|
 |Postcondition|The user has set a new password which they can use to login to the system.|
-|Main scenario|
-* user clicks on the "forgot password"-option that is displayed during the login process
+|Main scenario|* user clicks on the "forgot password"-option that is displayed during the login process
 * user enters the email-address associated with their account (1)
 * the system sends an email to the user's email-adress containing their username and a link to reset their password
 * the user enters their new password into two separate fields
 * user clicks on "set new password"
 * if the passwords in both fields are equal, the system sets the user's password to the newly specified one (2)
 * the user is forwarded to the login screen and can proceed to login with their new password|
-|Alternative scenario|
-(1)
+|Alternative scenario|(1)
 * the entered email-address doesn't match any account -> no email is sent
 * setting a new password will not be possible without an associated email-address
 \
