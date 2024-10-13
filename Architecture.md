@@ -9,3 +9,4 @@ This table only serves as an overview to be referenced in the use cases. Each en
 |E4|`/projects`|page containing a list of all projects|
 |E5|`/wishlist`|page containing a list of all wishlisted miniatures and materials|
 |E6|`/setup`|page guiding a new user through setting up the web app for their needs|
+|E7|`/materials`|page containing all materials. It also contains features for filtering materials|
