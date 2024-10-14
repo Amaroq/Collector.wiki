@@ -141,7 +141,7 @@
 |Postcondition|The new label can be added to miniatures and be used in the process of adding new miniatures or boxes.|
 |Main scenario|<ul><li>user enters a label-name to the text field in the label list window</li><li>user submits the label by clicking the "+"-button</li><li>the label is automatically assigned to whereever the label adding-process was started</li></ul>|
 |Alternative scenario|In case the user already has 20 labels a warning is displayed that they reached the maximum number of labels and can not create more.|
-|Related Use Cases|W4, W5|
+|Related Use Cases|W4, W5, W16|
 
 > As labels should be able to be added quickly, the list of labels is always displayed in a popup-window. For each label there is always an "x"-symbol present, that can be used to quickly delete the label. Analogously in this popup-window there is always a textbar present to quickly add a new label.
 
@@ -166,7 +166,7 @@
 |Postcondition|no miniature is assigned this label anymore and the label is removed from the database|
 |Main scenario|<ul><li>user clicks on the "x"-symbol next to a label</li><li>the label is not displayed in the label list anymore</li></ul>|
 |Alternative scenario|If the label is assigned to at least one miniature, a warning is displayed detailing the consequences of this action. Users have to confirm the deletion of this label in a popup window. They may always choose to not delete the label and go back using the "cancel" button|
-|Related Use Cases|W4, W5|
+|Related Use Cases|W4, W5, W16|
 
 
 |Use Case|Deleting a project|
@@ -175,116 +175,115 @@
 |actors|user|
 |Description|the user deletes a project.|
 |Precondition|user is authenticated and the project the user wants to delete exists and belongs to the user. The user is in the projects page (E4) and is viewing a project.|
-|Postcondition|the project is not displayed in the project-list and miniatures as well as materials cannot be added to this project. The project is deleted from the database|
-|Main scenario|<ul>|
-|Alternative scenario|<alt scenario>|
+|Postcondition|the project is not displayed in the project-list and miniatures as well as materials cannot be added to this project. The project is deleted from the database. Miniatures and materials that were previously assigned to this project are not assigned to this project anymore.|
+|Main scenario|<ul><li>user clicks on "delete project"</li><li>user is prompted with a warning detailing the consequences of this action</li><li>user confirms the deletion process by clicking on "delete"</li><li>user is redirected to the projects page (E4)</li></ul>|
+|Alternative scenario|user can choose to not delete the project by clicking "cancel" when prompted to confirm the deletion process.|
 |Related Use Cases|W29|
-
 
 |Use Case|Changing a miniature's state|
 |---|---|
 |ID|W15|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|the user changes the state (refering to the readiness-state of a miniature). Possible states are: "unbuilt", "built", "primed", "painted", "based", "finished"|
+|Precondition|user is authenticated and the miniature belongs to the user|
+|Postcondition|the status of the miniature is changed to the selected status.|
+|Main scenario|<ul><li>user clicks on the status of a miniature</li><li>a menu appears in which all possible states are listed</li><li>user clicks on the appropriate state</li><li>the popup closes</li></ul>|
+|Alternative scenario|-|
+|Related Use Cases|-|
 
 
 |Use Case|Adding a label to a miniature|
 |---|---|
 |ID|W16|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|a user adds a label to a miniature|
+|Precondition|the user is authenticated and label and miniature belong to the user|
+|Postcondition|the miniature is now assigned the appropriate label. The miniature is now displayed when filtering for that label.|
+|Main scenario|<ul><li>user clicks on the label field</li><li>a list of labels is displayed</li><li>the user clicks on the appropriate label</li><li>the list of labels is no longer displayed</li></ul>|
+|Alternative scenario|the user may choose to add or remove labels as detailed in W11 and W13.|
+|Related Use Cases|W4, W5, W11, W13|
 
 
 |Use Case|Adding a miniature to a project|
 |---|---|
 |ID|W17|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user adds a miniature to an existing project from the project page (E4) while viewing a project.|
+|Precondition|The user is authenticated and the project belongs to the user.|
+|Postcondition|The newly added miniature(s) are displayed in the project details. The newly added miniature(s) cannot be added to any further projects.|
+|Main scenario|<ul><li>user clicks on "add miniatures"</li><li>user is presented with a list of available miniatures</li><li>user clicks on the "+"-symbol on the right side of each miniature list entry</li><li>user clicks on "add miniatures"</li><li>user is redirected to the project details page (E4).|
+|Alternative scenario|-|
+|Related Use Cases|W7|
 
 
 |Use Case|Removing a miniature from a project|
 |---|---|
 |ID|W18|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user removes a miniature from a project.|
+|Precondition|The user is authenticated, project and miniature belong to the user. The user is currently on the projects page (E4), viewing project details.|
+|Postcondition|The miniature is no longer assigned to that project and can be added to any other project.|
+|Main scenario|<ul><li>user clicks on the "x"-symbol on the right side of each miniature list entry</li><li>the entry in the miniature list is now displayed differntly to mark it's deletion from the project</li><li>user may choose to remove more miniatures the same way</li><li>user clicks on "save"</li><li>the miniatures are not displayed in the list anymore</li></ul>|
+|Alternative scenario|If the user clicked on the "x" symbol for the wrong miniature by accident, they may choose to revert the selection by clicking on the newly appeared "<-" symbol. The miniature is now displayed normally and will not be considered as to-be-removed from the project. A user may revert all changes by clicking on the "cancel" button that appears after the first change to miniatures has been made. No changes will be applied.|
+|Related Use Cases|-|
 
 
 |Use Case|Adding a miniature to a category|
 |---|---|
 |ID|W19|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user assignes a category to a miniature.|
+|Precondition|The user is authenticated and category as well as miniature belong to them.|
+|Postcondition|The miniature is assigned to the appropriate category and can be found using relevant filter options for that category. The miniature can not be added to any other category.|
+|Main scenario|<ul><li>user clicks on the category field in the miniature list (E3)</li><li>a list of all available categories is displayed</li><li>user selects the appropriate category</li><li>user confirms the selection by clicking on "save"</li><li>the popup window closes</li></ul>|
+|Alternative scenario|In case the user wants to add a new category, they may choose to "add category" in which case they are redirected to the adding a category process as detailed in W9.|
+|Related Use Cases|W4, W5, W9|
 
 |Use Case|Removing a miniature from a category|
 |---|---|
 |ID|W20|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user removes the assigned category from a miniature.|
+|Precondition|The user is authenticated and the category and miniature belong to them. The user is in the miniatures page (E4).|
+|Postcondition|The miniature is not assigned to that category anymore and can be added to a different (or the same) category.|
+|Main scenario|<ul><li>user clicks on the category field of the miniature list entry</li><li>a contextmenu is displayed, showing the currently assigned category</li><li>the user clicks on the "x"-symbol next to the currently active category</li><li>the contextwindow displays a list of all available categories</li><li>user clicks on "save"</li><li>the contextmenu closes</li></ul>|
+|Alternative scenario|The user may choose to assign a new category directly from this instance of the category list. If they do so, the old category is removed for this miniature and the newly selected on is assigned. Adding a new category as detailed in W9 applies here as well.|
+|Related Use Cases|W9, W19|
 
 |Use Case|Adding a material to a project|
 |---|---|
 |ID|W21|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user adds an existing material to an existing project.|
+|Precondition|The user is authenticated and material and project belong to them.|
+|Postcondition|The material is now displayed in the project details page (E4). The project is displayed in the material list for the corresponding material entry (E7).|
+|Main scenario|<ul><li>user clicks on "add material"</li><li>a list of all available materials (materials not yet assigned to this project) is displayed</li><li>the user clicks on the "+"-symbol on the right side of the appropriate material list entry</li><li>the user clicks on save</li><li>user is redirected to the project details page (E4)</li></ul>|
+|Alternative scenario|In case the material is already in use for another project a warning will be displayed, informing the user about the fact, the material is already in use in a different project.|
+|Related Use Cases|-|
 
 
 |Use Case|Removing a material from a project|
 |---|---|
 |ID|W22|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user removes a material from a project.|
+|Precondition|The user is authenticated and material as well as project belong to them. There is at least one material assigned to the project. The user is in the project details page (E4).|
+|Postcondition|The material is no longer assigned to this project. The material is not displayed in the project details page (E4), can be added again to the same project, as well as to any other project (as detailed in W21).|
+|Main scenario|<ul><li>in the project details page a list of all materials assigned to this project is displayed</li><li>the user clicks on the "x"-symbol on the right side of the appropriate material list entry</li><li>the material is displayed differently to mark its removal from the project</li><li>user may choose to remove any number of materials that not exceeds the total number of materials assigned to this project</li><li>user clicks on "save"</li><li>the material list for this project changes and does not display any of the removed materials anymore</li><li>|
+|Alternative scenario|If the user clicked on the "x"-symbol for the wrong material by accident, they may choose to undo that action by clicking on the "<-" button. In this case the material list entry is displayed normally and will not be considered for removal from the project as stated above.|
+|Related Use Cases|W21|
 
 
-|Use Case|Adding a miniature to the wishlist|
+|Use Case|Filter miniatures for publisher|
 |---|---|
 |ID|W23|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user chooses a publisher/manufacturer who's miniatures will be displayed.|
+|Precondition|The user is authenticated and has miniatures in their collection (wishlisted or otherwise).|
+|Postcondition|A list of miniatures of the selected publishers/manufacturers is displayed. No miniatures of any other publisher/manufacturer are displayed.|
+|Main scenario|<ul><li>user is in miniatures list or wishlist (E3, E5)</li><li>user clicks on the "filter" button</li><li>user clicks on "manufacturer" dropdown menu</li><li>a list of all manufacturers of miniatures in the user's collection is displayed</li><li>user selects one or more manufacturers from this list</li><li>user clicks on "filter" button</li><li>the filter menu closes</li></ul>|
+|Alternative scenario|The process of selecting a filter can always be aborted by clicking on the "cancel" button.|
+|Related Use Cases|-|
 
 
 |Use Case|Transforming a wishlisted miniature to a bought miniature|
