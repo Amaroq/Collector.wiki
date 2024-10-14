@@ -337,166 +337,188 @@
 |Use Case|Removing a box from the wishlist|
 |---|---|
 |ID|W28|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user removes a box from their wishlist.|
+|Precondition|The user is authenticated and has at least one box containing miniatures on their wishlist.|
+|Postcondition|The box as well as the miniatures the box contains is not displayed in the wishlist (E5) anymore. The miniatures from that box that were assigned to any projects are not displayed in the project details page anymore (E4).|
+|Main scenario|<ul><li>user filters their wishlist for the box they want to delete (W42)</li><li>user clicks on the contextmenu on the left side of the wishlist entry</li><li>user clicks on "delete box"</li><li>a warning is displayed detailing the consequences of this action</li><li>user confirms the deletion process by clicking on "delete"</li><li>user is redirected to the wishlist page (E5)</li></ul>|
+|Alternative scenario|The user may choose to abort the deletion process by clicking on "cancel" when displayed with the above mentioned warning.|
+|Related Use Cases|W42|
 
 
 |Use Case|Viewing a project|
 |---|---|
 |ID|W29|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user views the details of a project, including all miniatures and materials in that project.|
+|Precondition|The user is authenticated and owns at least one project.|
+|Postcondition|All information about the project as well as all miniatures and materials in that project are displayed.|
+|Main scenario|<ul><li>user is in the projects page (E4)</li><li>user clicks on the appropriate project's name</li><li>the project details are displayed</ul>|
+|Alternative scenario|-|
+|Related Use Cases|-|
 
 
 |Use Case|Filter miniatures using categories|
 |---|---|
 |ID|W30|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user filters their miniature list page (E3) or wishlist (E5) for miniatures belonging to (a) certain category/categories.|
+|Precondition|The user is authenticated and has at least one miniature in a category.|
+|Postcondition|Only miniatures that belong to the selected categories are displayed.|
+|Main scenario|<ul><li>user clicks on the "filter"-button</li><li>user clicks on the "category"-button</li><li>a dropdown with all categories the user owns is displayed</li><li>user clicks on one or more entries in the category-dropdown</li><li>user clicks "filter"</li><li>a list of miniatures belonging to the selected categories is displayed</li></ul>|
+|Alternative scenario|The user may choose to abort the filtering process by clicking on "cancel". No filter is applied and all miniatures are displayed.|
+|Related Use Cases|-|
 
 
 |Use Case|Filter miniatures using labels|
 |---|---|
 |ID|W31|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user filters their miniature list page (E3) or wishlist page (E5) for miniatures that have one or more selected labels.|
+|Precondition|The user is authenticated and has at least one label on one miniature they own.|
+|Postcondition|Only miniatures that have the selected label are displayed in the miniature list page (E3) or wishlist (E5).|
+|Main scenario|<ul><li>user clicks on the "filter"-button</li><li>user clicks on the "label"-button</li><li>a dropdown with all labels the user owns is displayed</li><li>user clicks on one or more entries in the label-dropdown</li><li>user clicks on "filter"</li><li>a list of miniatures that are assigned the selected labels is displayed</li></ul>|
+|Alternative scenario|The user may choose to abort the filtering process by clicking on "cancel". No filter is applied and all miniatures are displayed.|
+|Related Use Cases|-|
 
 
 |Use Case|Filter for wishlisted miniatures|
 |---|---|
 |ID|W32|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user displays all miniatures on their wishlist.|
+|Precondition|The user is authenticated.|
+|Postcondition|All wishlisted miniatures are displayed.|
+|Main scenario|<ul><li>user clicks on the "wishlist" menu item</li><li>all miniatures that have the `wishlisted` Boolean set to `true` are displayed</li></ul>|
+|Alternative scenario|If the user is in the miniatures page (E3) they may choose to include wishlisted miniatures in that list. They can do so by toggling "include wishlisted miniatures" on. Wishlisted miniatures as well as bought miniatures are now displayed in the miniatures list (E3). This setting is not saved.|
+|Related Use Cases|-|
 
 
 |Use Case|Filter for bought miniatures|
 |---|---|
 |ID|W33|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user views a list of all miniatures they own.|
+|Precondition|The user is authenticated.|
+|Postcondition|All miniatures the user has bought (and thus have their `wishlisted` Boolean set to `false`) are displayed in the miniatures list page (E3).|
+|Main scenario|<ul><li>user clicks on the "miniatures" menu item</li></ul>|
+|Alternative scenario|If the user has set the "include wishlisted miniatures" toggle set to on (W32) they may choose to untoggle that option. Now only bought miniatures are displayed.|
+|Related Use Cases|W32|
 
 
 |Use Case|Filter miniatures by state|
 |---|---|
 |ID|W34|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user filters their miniature list page by a certain readiness state.|
+|Precondition|The user is authenticated.|
+|Postcondition|Only miniatures that have the selected state are displayed in the miniatures list page (E3).|
+|Main scenario|<ul><li>user clicks on the "filter"-button</li><li>user clicks on the "state"-button</li><li>user selects one or more states by clicking on their name(s)</li><li>user clicks on "filter"</li><li>only miniatures that have the selected states are displayed</li></ul>|
+|Alternative scenario|The user may choose to abort the filtering process by clicking on the "cancel"-button. No filter is applied and all miniatures are displayed.|
+|Related Use Cases|-|
 
 
 |Use Case|View all miniatures|
 |---|---|
 |ID|W35|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user displays all miniatures they own and have wishlisted in the miniatures list page (E3).|
+|Precondition|The user is authenticated.|
+|Postcondition|All miniatures are displayed in the list, regardless of their `wishlisted` value.|
+|Main scenario|analogously to the alternative scenario detailed in W32|
+|Alternative scenario|-|
+|Related Use Cases|W32|
 
 
 |Use Case|View all materials|
 |---|---|
 |ID|W36|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user views all materials they own.|
+|Precondition|The user is authenticated.|
+|Postcondition|All materials the user owns are displayed.|
+|Main scenario|<ul><li>user clicks on the "materials" menu item</li><li>a list of all materials are displayed</li><li>wishlisted materials are marked by an "wishlist" icon</li></ul>|
+|Alternative scenario|-|
+|Related Use Cases|-|
 
 
 |Use Case|View statistics|
 |---|---|
 |ID|W37|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user views statistics on their collection and projects.|
+|Precondition|The user is authenticated and has miniatures in their collection.|
+|Postcondition|Statistics regarding the authenticated user are displayed.|
+|Main scenario|<ul><li>user clicks on their profile icon</li><li>statistics are displayed</li></ul>|
+|Alternative scenario|The user may also use the "statistics" menu button to navigate to their statistics.|
+|Related Use Cases|-|
 
 
 |Use Case|Change username|
 |---|---|
 |ID|W38|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user changes their username.|
+|Precondition|The user is authenticated and the value of `lastUsernameChange` is at least half a year in the past.|
+|Postcondition|The username is changed in the DB. The user can use their new username to log in. The user cannot use their old username to log in.|
+|Main scenario|<ul><li>user clicks on their profile icon</li><li>user clicks on the "change username" icon</li><li>a warning is displayed that they can only change their username once every 6 months</li><li>user enters their new username</li><li>user confirms the change by clicking on "change username"</li><li>an email is sent to the user's email-adress containging the old and the new username</li></ul>|
+|Alternative scenario|If the user's `lastUsernameChange` value is younger than 6 months, a username change is not possible. The next possible date of changing the username will be displayed. If the new username the user chose is already in use, the user cannot change their username to that and will be prompted to select a different one. The user can choose to abort the process of changing their username by clicking on "cancel".|
+|Related Use Cases|-|
 
 
 |Use Case|Change password|
 |---|---|
 |ID|W39|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user changes their password.|
+|Precondition|The user is authenticated.|
+|Postcondition|The user can use their new password to login. The user can no longer use their old password to log in.|
+|Main scenario|<ul><li>user clicks on their profile icon</li><li>user clicks on "change password"</li><li>user is promted to enter their old password</li><li>user is prompted to enter their new password twice in the same manner detailed during the forgot password process (W3)</li><li>user confirms the password change by clicking on "change password"</li><li>an email is sent to the user's email-adress informing them about the date and time of the password change</li></ul>|
+|Alternative scenario|-|
+|Related Use Cases|W3|
 
 
 |Use Case|Change email-address|
 |---|---|
 |ID|W40|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user changes the email adress associated with their account.|
+|Precondition|The user is authenticated.|
+|Postcondition|The new email adress is used to sent information about their account (e.g. for requesting a new password (W3) or the username change information (W38)|
+|Main scenario|<ul><li>user clicks on their profile icon</li><li>user clicks on "change email adress"</li><li>user enters the new email adress</li><li>an email is sent to the new email adress containing a confirmation link</li><li>user clicks on the link in the email</li><li>the new email adress is confirmed</li><li>user is redirected to their profile page</li></ul>|
+|Alternative scenario|If the confirmation link from the email is not clicked within 15 minutes, the change will be aborted.|
+|Related Use Cases|-|
 
 
 |Use Case|Delete account|
 |---|---|
 |ID|W41|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user deletes their account.|
+|Precondition|The user is authenticated.|
+|Postcondition|All information about the user (their username, their password, their email adress etc.) are deleted from the database. The user can no longer sign in. All miniatures from their collection, projects, custom labels and categories etc. are deleted.|
+|Main scenario|<ul><li>user clicks on their profile icon</li><li>user clicks on "delete account"</li><li>a warning detailing the consequences of their action is displayed</li><li>user confirms the action by clicking on the "delete account" button</li><li>a window is displayed, informing the user to check their email and confirm the account deletion</li><li>an email is sent to the user's email adress containing a confirmation link</li><li>user clicks on the confirmation link</li><li>user is promted to enter their username and password</li><li>user confirms the deletion by clicking on "yes, delete account"</li><li>the user is logged out and redirected to the home page</li></ul>|
+|Alternative scenario|The user may choose to abort the deletion progress at any point by clicking on "cancel deletion"|
+|Related Use Cases|-|
+
+|Use Case|Viewing wishlisted boxes|
+|---|---|
+|ID|W42|
+|actors|user|
+|Description|The user views a wishlisted box|
+|Precondition|The user is authenticated and has at least one box containing miniatures on their wishlist|
+|Postcondition|All information about the box and its miniatures are displayed|
+|Main scenario|<ul><li>user clicks on the "wishlist" menu button</li><li>a list of all wishlisted miniatures is displayed</li><li>user clicks on "show boxes"</li><li>a list of all wishlisted boxes containing miniatures is displayed</li><li>user clicks on the name of one of the wishlisted box list entries</li><li>all information about the box as well as miniatures contained in it are displayed</li></ul>|
+|Alternative scenario|-|
+|Related Use Cases|W43|
+
+|Use Case|Viewing owned boxes|
+|---|---|
+|ID|W43|
+|actors|user|
+|Description|The user views a box they own|
+|Precondition|The user is authenticated and owns at least one box containing miniatures|
+|Postcondition|All information about the box and its miniatures are displayed|
+|Main scenario|<ul><li>user clicks on "miniatures" menu button</li><li>a list of all miniatures is displayed (E3)</li><li>user clicks on "show boxes"</li><li>a list of all boxes containing miniatures is displayed</li><li>user clicks on the name of one of the boxes</li><li>all information about the box as well as miniatures contained in it are displayed</li></ul>|
+|Alternative scenario|If the user toggles "include wishlisted" as detailed in W32, also wishlisted boxes are included in the list (W42)|
+|Related Use Cases|W32, W42|
