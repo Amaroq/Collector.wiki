@@ -289,49 +289,49 @@
 |Use Case|Transforming a wishlisted miniature to a bought miniature|
 |---|---|
 |ID|W24|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|A miniature that is on the wishlist (and does not have an `acquiredDate`) is moved to the miniatures-collection.|
+|Precondition|The user is authenticated and has at least one miniature on their wishlist.|
+|Postcondition|The previously wishlisted miniature is now displayed as a bought miniature and can be added to projects. The date of aquiring is displayed and the `wishlisted` Boolean is set to `false`.|
+|Main scenario|<ul><li>a list of all wishlisted miniatures is displayed (E5)</li><li>user uses the "bought" toggle on the right side of the wishlist list entry</li><li>user is promted to enter a date of aquiring the miniature</li><li>user clicks on save</li><li>the previously wishlisted miniature does not appear in the wishlist anymore and instead is displayed in the miniatures list (E3)</li></ul>|
+|Alternative scenario|If the user enters a date in the future, a warning is displayed and the process cannot be continued. A date that is at most "today" must be entered.|
+|Related Use Cases|-|
 
 
-|Use Case|Adding a box to the wishlist|
+|Use Case|Deleting a miniature|
 |---|---|
 |ID|W25|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user removes a miniature from their collection|
+|Precondition|The user is authenticated and has at least one miniature in their collection that belongs to them.|
+|Postcondition|The miniature is not displayed at any point in the web application. The miniature is removed from the database and cannot be added to any project, category or other.|
+|Main scenario|<ul><li>user clicks on the context menu on the left side of the miniature list entry</li><li>user clicks on "delete miniature"</li><li>user is promted with a warning detailing the consequences of this action</li><li>user clicks on "delete"</li><li>the miniature is deleted from the database and not displayed in the miniatures list (E3) or any other place anymore</li></ul>|
+|Alternative scenario|The user may cancel the deletion process when promted to confirm the action by clicking on the "cancel" button.|
+|Related Use Cases|-|
 
 
 |Use Case|Tranforming a wishlisted box to a bought box|
 |---|---|
 |ID|W26|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|A box of miniatures that is on the wishlist (and does not have an `acquiredDate`) is moved to the miniatures-collection.|
+|Precondition|The user is authenticated and has at least one box on their wishlist.|
+|Postcondition|The miniatures that the box is containing are displayed on the miniatures page (E3) and not on the wishlist anymore (E5).|
+|Main scenario|analogously to W24|
+|Alternative scenario|-|
+|Related Use Cases|W24|
 
 
-|Use Case|Removing a miniature from the wishlist|
+|Use Case|Deleting a miniature from the wishlist|
 |---|---|
 |ID|W27|
-|actors|<actors>|
-|Description|<description>|
-|Precondition|<precondition>|
-|Postcondition|<postcondition>|
-|Main scenario|<main scenario>|
-|Alternative scenario|<alt scenario>|
-|Related Use Cases|<rel uc>|
+|actors|user|
+|Description|The user deletes a wishlisted miniature.|
+|Precondition|The user is authenticated and has at least on miniature on their wishlist that belongs to them.|
+|Postcondition|The wishlisted miniature is removed from the database and is not displayed in the wishlist page (E5) or any project or category it was assigned to anymore.|
+|Main scenario|analogously to W25|
+|Alternative scenario|analogously to W25|
+|Related Use Cases|W25|
 
 
 |Use Case|Removing a box from the wishlist|
